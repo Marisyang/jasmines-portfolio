@@ -1,3 +1,5 @@
+const SOUND_PERSONA_URL = 'https://marisyang.github.io/jasmines-portfolio/sound-persona/';
+
 const A='./assets/';
 const groups=[
   {id:'graphic',name:'Graphic Design & Visual Research'},
@@ -16,7 +18,7 @@ const projects=[
     cover: 'sound-overload-cover.jpg',
     tone: 'dark',
     video: 'sound-overload-film.mp4',
-    url: 'https://9kxg70pv4-soundpersonapreview-10u3y6r3co.maozi.io/',
+    url: SOUND_PERSONA_URL,
     urlLabel: 'Try Sound Persona',
     sections: [
       {
@@ -58,7 +60,7 @@ const projects=[
         text: 'The browser experience lets visitors explore the four settings, respond to their soundscapes, and see a profile based on their answers.',
         gallery: ['sound-02.jpg', 'sound-10.jpg', 'sound-14.jpg', 'sound-16.jpg', 'sound-23.jpg', 'sound-28.jpg'],
         links: [
-          { path: 'https://9kxg70pv4-soundpersonapreview-10u3y6r3co.maozi.io/', label: 'Open Sound Persona', primary: true },
+          { path: SOUND_PERSONA_URL, label: 'Open Sound Persona', primary: true },
           { path: 'sound-persona-preview.pdf', label: 'See the web preview (PDF)' },
         ],
       },
