@@ -41,3 +41,6 @@ img{height:auto}
 .intro-note{max-width:610px;margin:0;font-size:clamp(17px,1.5vw,23px);line-height:1.42;letter-spacing:-.015em;color:#202420}
 @media(max-width:640px){.intro-space{min-height:188px}.intro-note{max-width:96%;font-size:16px;line-height:1.45}}
 .gallery-item:has(img[src*="design-research-a2-"]){background:#080808;padding:12px}
+
+.supplemental-clip{margin-top:48px}
+.supplemental-clip video{display:block;width:min(100%,960px);max-height:75vh;margin:0 auto;background:#10151a}
